@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bookings — Hotel Management</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">🏨</span>
+            <span class="logo-text">Grand<br><strong>Vista</strong></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html">📊 Dashboard</a></li>
+            <li><a href="rooms.html">🛏 Rooms</a></li>
+            <li><a href="guests.html">👤 Guests</a></li>
+            <li class="active"><a href="bookings.html">📋 Bookings</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-bar"><h1>Bookings</h1></header>
+
+        <section class="table-section">
+            <div class="section-header"><h2>New Booking</h2></div>
+            <div class="form-card">
+                <div class="form-group">
+                    <label>Guest</label>
+                    <select>
+                        <option>Arjun Sharma (ID: 1)</option>
+                        <option>Priya Patel (ID: 2)</option>
+                        <option>Rahul Verma (ID: 3)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Room</label>
+                    <select>
+                        <option>101 — Single — ₹2,500/night</option>
+                        <option>202 — Deluxe — ₹6,500/night</option>
+                        <option>302 — Double — ₹4,500/night</option>
+                    </select>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                    <div class="form-group"><label>Check-In Date</label><input type="date"></div>
+                    <div class="form-group"><label>Check-Out Date</label><input type="date"></div>
+                </div>
+                <div class="form-group"><label>Special Requests</label><textarea rows="2" placeholder="Early check-in, extra towels, etc."></textarea></div>
+                <button class="btn-primary" onclick="alert('Connect to Java backend via REST to create booking.')">Create Booking</button>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <div class="section-header"><h2>All Bookings</h2></div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>ID</th><th>Guest</th><th>Room</th><th>Check-In</th><th>Check-Out</th><th>Nights</th><th>Amount</th><th>Status</th><th>Action</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1001</td><td>Arjun Sharma</td><td>201</td>
+                            <td>2025-04-01</td><td>2025-04-04</td><td>3</td><td>₹27,000</td>
+                            <td><span class="badge checked-in">Checked In</span></td>
+                            <td><button class="btn-primary" style="padding:5px 12px;font-size:0.75rem;" onclick="alert('Check-out booking #1001')">Check Out</button></td>
+                        </tr>
+                        <tr>
+                            <td>#1002</td><td>Priya Patel</td><td>102</td>
+                            <td>2025-04-02</td><td>2025-04-05</td><td>3</td><td>₹13,500</td>
+                            <td><span class="badge confirmed">Confirmed</span></td>
+                            <td><button class="btn-danger" onclick="alert('Cancel booking #1002')">Cancel</button></td>
+                        </tr>
+                        <tr>
+                            <td>#1003</td><td>Rahul Verma</td><td>301</td>
+                            <td>2025-03-28</td><td>2025-04-01</td><td>4</td><td>₹10,000</td>
+                            <td><span class="badge checked-out">Checked Out</span></td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="../js/main.js"></script>
+</body>
+</html>

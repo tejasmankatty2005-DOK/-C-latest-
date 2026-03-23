@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rooms — Hotel Management</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">🏨</span>
+            <span class="logo-text">Grand<br><strong>Vista</strong></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html">📊 Dashboard</a></li>
+            <li class="active"><a href="rooms.html">🛏 Rooms</a></li>
+            <li><a href="guests.html">👤 Guests</a></li>
+            <li><a href="bookings.html">📋 Bookings</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-bar">
+            <h1>Rooms</h1>
+        </header>
+
+        <!-- Add Room Form -->
+        <section class="table-section">
+            <div class="section-header"><h2>Add New Room</h2></div>
+            <div class="form-card">
+                <div class="form-group">
+                    <label>Room Number</label>
+                    <input type="text" id="roomNumber" placeholder="e.g. 401">
+                </div>
+                <div class="form-group">
+                    <label>Room Type</label>
+                    <select id="roomType">
+                        <option value="SINGLE">Single</option>
+                        <option value="DOUBLE">Double</option>
+                        <option value="SUITE">Suite</option>
+                        <option value="DELUXE">Deluxe</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Price Per Night (₹)</label>
+                    <input type="number" id="roomPrice" placeholder="e.g. 4500">
+                </div>
+                <div class="form-group">
+                    <label>Floor</label>
+                    <input type="number" id="roomFloor" placeholder="e.g. 4">
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="roomDesc" rows="2" placeholder="Room description..."></textarea>
+                </div>
+                <button class="btn-primary" onclick="alert('Connect to Java backend via HTTP/REST to save.')">Add Room</button>
+            </div>
+        </section>
+
+        <!-- Rooms Table -->
+        <section class="table-section">
+            <div class="section-header"><h2>All Rooms</h2></div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room No.</th>
+                            <th>Type</th>
+                            <th>Floor</th>
+                            <th>Price/Night</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td><td>Single</td><td>1</td><td>₹2,500</td>
+                            <td><span class="badge checked-in">Available</span></td>
+                            <td><button class="btn-danger">Set Maintenance</button></td>
+                        </tr>
+                        <tr>
+                            <td>102</td><td>Double</td><td>1</td><td>₹4,500</td>
+                            <td><span class="badge cancelled">Booked</span></td>
+                            <td><button class="btn-danger">Cancel</button></td>
+                        </tr>
+                        <tr>
+                            <td>201</td><td>Suite</td><td>2</td><td>₹9,000</td>
+                            <td><span class="badge cancelled">Booked</span></td>
+                            <td><button class="btn-danger">Cancel</button></td>
+                        </tr>
+                        <tr>
+                            <td>202</td><td>Deluxe</td><td>2</td><td>₹6,500</td>
+                            <td><span class="badge checked-in">Available</span></td>
+                            <td><button class="btn-danger">Set Maintenance</button></td>
+                        </tr>
+                        <tr>
+                            <td>301</td><td>Single</td><td>3</td><td>₹2,500</td>
+                            <td><span class="badge confirmed">Maintenance</span></td>
+                            <td><button class="btn-danger">Mark Available</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="../js/main.js"></script>
+</body>
+</html>

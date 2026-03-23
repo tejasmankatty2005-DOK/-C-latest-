@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guests — Hotel Management</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">🏨</span>
+            <span class="logo-text">Grand<br><strong>Vista</strong></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html">📊 Dashboard</a></li>
+            <li><a href="rooms.html">🛏 Rooms</a></li>
+            <li class="active"><a href="guests.html">👤 Guests</a></li>
+            <li><a href="bookings.html">📋 Bookings</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="top-bar"><h1>Guests</h1></header>
+
+        <section class="table-section">
+            <div class="section-header"><h2>Register Guest</h2></div>
+            <div class="form-card">
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                    <div class="form-group"><label>First Name</label><input type="text" placeholder="Arjun"></div>
+                    <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma"></div>
+                </div>
+                <div class="form-group"><label>Email</label><input type="email" placeholder="arjun@email.com"></div>
+                <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91-9876543210"></div>
+                <div class="form-group"><label>Address</label><textarea rows="2" placeholder="City, State"></textarea></div>
+                <div class="form-group"><label>ID Proof (Aadhaar / Passport No.)</label><input type="text"></div>
+                <button class="btn-primary" onclick="alert('Connect to Java backend via REST.')">Register Guest</button>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <div class="section-header"><h2>All Guests</h2></div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Address</th><th>Action</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Arjun Sharma</td><td>arjun.sharma@email.com</td><td>+91-9876543210</td><td>Mumbai</td><td><button class="btn-danger">Delete</button></td></tr>
+                        <tr><td>2</td><td>Priya Patel</td><td>priya.patel@email.com</td><td>+91-9876543211</td><td>Pune</td><td><button class="btn-danger">Delete</button></td></tr>
+                        <tr><td>3</td><td>Rahul Verma</td><td>rahul.verma@email.com</td><td>+91-9876543212</td><td>Delhi</td><td><button class="btn-danger">Delete</button></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="../js/main.js"></script>
+</body>
+</html>

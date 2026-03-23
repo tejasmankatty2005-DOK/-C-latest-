@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">🏨</span>
+            <span class="logo-text">Grand<br><strong>Vista</strong></span>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><a href="index.html">📊 Dashboard</a></li>
+            <li><a href="pages/rooms.html">🛏 Rooms</a></li>
+            <li><a href="pages/guests.html">👤 Guests</a></li>
+            <li><a href="pages/bookings.html">📋 Bookings</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <span>Powered by Java + MySQL</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h1>Dashboard</h1>
+            <div class="date-display" id="currentDate"></div>
+        </header>
+
+        <!-- Stats Cards -->
+        <section class="stats-grid">
+            <div class="stat-card rooms">
+                <div class="stat-icon">🛏</div>
+                <div class="stat-info">
+                    <span class="stat-label">Total Rooms</span>
+                    <span class="stat-value">24</span>
+                </div>
+            </div>
+            <div class="stat-card available">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <span class="stat-label">Available</span>
+                    <span class="stat-value">14</span>
+                </div>
+            </div>
+            <div class="stat-card guests">
+                <div class="stat-icon">👤</div>
+                <div class="stat-info">
+                    <span class="stat-label">Guests</span>
+                    <span class="stat-value">38</span>
+                </div>
+            </div>
+            <div class="stat-card bookings">
+                <div class="stat-icon">📋</div>
+                <div class="stat-info">
+                    <span class="stat-label">Active Bookings</span>
+                    <span class="stat-value">10</span>
+                </div>
+            </div>
+            <div class="stat-card revenue">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <span class="stat-label">Revenue</span>
+                    <span class="stat-value">₹1,42,500</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Bookings Table -->
+        <section class="table-section">
+            <div class="section-header">
+                <h2>Recent Bookings</h2>
+                <a href="pages/bookings.html" class="btn-link">View All →</a>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Guest</th>
+                            <th>Room</th>
+                            <th>Check-In</th>
+                            <th>Check-Out</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1001</td>
+                            <td>Arjun Sharma</td>
+                            <td>201 (Suite)</td>
+                            <td>2025-04-01</td>
+                            <td>2025-04-04</td>
+                            <td>₹27,000</td>
+                            <td><span class="badge checked-in">Checked In</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1002</td>
+                            <td>Priya Patel</td>
+                            <td>102 (Double)</td>
+                            <td>2025-04-02</td>
+                            <td>2025-04-05</td>
+                            <td>₹13,500</td>
+                            <td><span class="badge confirmed">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1003</td>
+                            <td>Rahul Verma</td>
+                            <td>301 (Single)</td>
+                            <td>2025-03-28</td>
+                            <td>2025-04-01</td>
+                            <td>₹10,000</td>
+                            <td><span class="badge checked-out">Checked Out</span></td>
+                        </tr>
+                        <tr>
+                            <td>#1004</td>
+                            <td>Sneha Iyer</td>
+                            <td>202 (Deluxe)</td>
+                            <td>2025-04-03</td>
+                            <td>2025-04-06</td>
+                            <td>₹19,500</td>
+                            <td><span class="badge confirmed">Confirmed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Room Availability Overview -->
+        <section class="room-overview">
+            <div class="section-header">
+                <h2>Room Overview</h2>
+                <a href="pages/rooms.html" class="btn-link">Manage Rooms →</a>
+            </div>
+            <div class="room-grid">
+                <div class="room-tile available" title="101 - Single - ₹2500/night">
+                    <span class="room-num">101</span><span class="room-type">Single</span>
+                </div>
+                <div class="room-tile booked" title="102 - Double - BOOKED">
+                    <span class="room-num">102</span><span class="room-type">Double</span>
+                </div>
+                <div class="room-tile booked" title="201 - Suite - BOOKED">
+                    <span class="room-num">201</span><span class="room-type">Suite</span>
+                </div>
+                <div class="room-tile available" title="202 - Deluxe">
+                    <span class="room-num">202</span><span class="room-type">Deluxe</span>
+                </div>
+                <div class="room-tile maintenance" title="301 - Single - MAINTENANCE">
+                    <span class="room-num">301</span><span class="room-type">Single</span>
+                </div>
+                <div class="room-tile available" title="302 - Double">
+                    <span class="room-num">302</span><span class="room-type">Double</span>
+                </div>
+            </div>
+            <div class="legend">
+                <span class="legend-item available">✦ Available</span>
+                <span class="legend-item booked">✦ Booked</span>
+                <span class="legend-item maintenance">✦ Maintenance</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
